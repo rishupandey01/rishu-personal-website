@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Rishu Pandey | Personal Website",
   description: "Welcome to Rishu Pandey's personal website.",
+  verification: {
+    google: "R6M5c1CltfdvS8w8eyaiIP07BPKHlt2ZCHl480UgWes",
+  },
 };
 
 export default function RootLayout({
